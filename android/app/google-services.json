@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "773006318782",
+    "project_id": "fasum-angelina-f63be",
+    "storage_bucket": "fasum-angelina-f63be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:773006318782:android:b5396d2852ffe46ca112ef",
+        "android_client_info": {
+          "package_name": "com.example.fasum_angelina"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxeD2CJNpFpfgkkyCzJHr1Val2HAXKeuM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
